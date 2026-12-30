@@ -12,6 +12,6 @@
     "deploy": "npm run build -w widget && npm run build -w functions && firebase deploy --project terry-shop --force && firebase deploy --project terry-shop --only hosting --config firebase.legacy.json"
   },
   "devDependencies": {
-    "firebase-tools": "^15.37.0"
+    "firebase-tools": "^16.0.1"
   }
 }
